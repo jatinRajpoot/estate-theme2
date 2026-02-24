@@ -1,0 +1,81 @@
+/**
+ * Editor Styles for Gutenberg
+ *
+ * @package Estate_Theme
+ */
+
+/* Match frontend typography */
+.editor-styles-wrapper {
+    font-family: 'Poppins', sans-serif;
+    color: #0a1628;
+    line-height: 1.6;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: #0a1628;
+}
+
+.editor-styles-wrapper h1 {
+    font-size: 42px;
+}
+
+.editor-styles-wrapper h2 {
+    font-size: 36px;
+}
+
+.editor-styles-wrapper h3 {
+    font-size: 28px;
+}
+
+.editor-styles-wrapper h4 {
+    font-size: 22px;
+}
+
+.editor-styles-wrapper a {
+    color: #2962FF;
+}
+
+.editor-styles-wrapper a:hover {
+    color: #0039CB;
+}
+
+/* Button styles */
+.editor-styles-wrapper .wp-block-button__link {
+    background: linear-gradient(135deg, #2962FF 0%, #448AFF 50%, #2962FF 100%);
+    color: #0a1628;
+    border-radius: 50px;
+    padding: 15px 35px;
+    font-weight: 500;
+}
+
+.editor-styles-wrapper .wp-block-button.is-style-outline .wp-block-button__link {
+    background: transparent;
+    border: 2px solid #2962FF;
+    color: #2962FF;
+}
+
+/* Quote styles */
+.editor-styles-wrapper blockquote {
+    border-left: 4px solid #2962FF;
+    padding-left: 20px;
+    font-style: italic;
+    color: #666;
+}
+
+/* Image styles */
+.editor-styles-wrapper img {
+    border-radius: 10px;
+}
+
+/* List styles */
+.editor-styles-wrapper ul li::marker,
+.editor-styles-wrapper ol li::marker {
+    color: #2962FF;
+}
